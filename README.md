@@ -1,64 +1,104 @@
-# 🧠 Problem Solving Journey
+# Problem Solving Journey
 
-This repository contains my problem-solving practice using JavaScript.
+My JavaScript problem-solving practice — solutions, explanations and Jest tests, organised by platform and problem number.
 
-## 📚 Table of Contents
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES%20Modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Jest](https://img.shields.io/badge/Tested%20with-Jest-C21325?style=flat-square&logo=jest&logoColor=white)](https://jestjs.io)
+[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](./.github/workflows/ci.yml)
 
--   [✅ Features](#-features)
--   [🧭 Navigate to Problems:](#-navigate-to-problems)
--   [🛠️ How to run locally](#️-how-to-run-locally)
--   [🤝 Contributing](#-contributing)
+## Overview
 
-## ✅ Features
+This repository tracks my data-structures and algorithms practice in JavaScript. Every problem lives in its own numbered folder containing:
 
--   🧩 Organized by problem number
--   📚 Readable explanations
--   🧪 Jest test cases
--   🧠 Easy to practice and clone
+- `solution.js` — the implementation as an ES module
+- `solution.test.js` — Jest unit tests covering the solution
+- `README.md` — problem statement, explanation, complexity analysis and tags
 
-## 🧭 Navigate to Problems:
+A GitHub Actions workflow runs the test suite on every push and pull request to `main`.
 
--   ### 🟠 [LeetCode Problems](./leetcode/README.md)
+## Problem Sets
 
--   ### 🔵 [Codeforces Problems](./codeforces/README.md)
+| Platform       | Status         | Problems                                                                 |
+| -------------- | -------------- | ------------------------------------------------------------------------ |
+| **Codeforces** | 18 solved      | [Browse Codeforces solutions](./codeforces/README.md)                    |
+| **LeetCode**   | In progress    | [LeetCode tracker](./leetcode/README.md) — solutions will be added soon  |
 
--   ### 🟢 [HackerRank Problems](./hacker_rank)
+### Codeforces
 
-## 🛠️ How to run locally
+Solved problems (with full explanations and tests):
 
-1. Clone the repo:
+`001` Watermelon · `002` Way Too Long Words · `003` Theatre Square · `004` Only One Digit · `005` Next Round · `006` Domino Piling · `007` Football · `008` Team · `009` Tram · `010` Helpful Maths · `011` Petya and Strings · `012` Beautiful Matrix · `013` Word Capitalization · `014` Elephant · `015` Wrong Subtraction · `016` B++ · `017` Boy or Girl · `019` Fashionable Array
 
-    ```bash
-    git clone https://github.com/frksarkar/problem-solving-journey.git
-    ```
+See the [Codeforces index](./codeforces/README.md) for links to each problem, topic and solution.
 
-2. Navigate to the project directory:
+## Repository Structure
 
-    ```
-    cd problem-solving-journey
-    ```
+```text
+problem-solving-journey/
+├── .github/workflows/ci.yml     # Runs the Jest suite on push / pull request
+├── codeforces/                  # Codeforces problems (001 … 019)
+│   ├── README.md                # Index table of solved problems
+│   └── 001-watermelon/
+│       ├── README.md            # Problem, approach and complexity
+│       ├── solution.js
+│       └── solution.test.js
+├── leetcode/                    # LeetCode tracker (solutions in progress)
+│   └── README.md
+├── package.json                 # Jest test scripts
+└── README.md
+```
 
-3. Install dependencies:
+## Run Locally
 
-    ```
-    npm install
-    ```
+### Prerequisites
 
-4. Run the tests:
+- Node.js 18 or newer
 
-    ```
-    npm test
-    ```
+### 1. Clone the repository
 
-## 🤝 Contributing
+```bash
+git clone https://github.com/frksarkar/problem-solving-journey.git
+cd problem-solving-journey
+```
 
-Want to add a new problem? Just create a new folder in the corresponding platform directory with this structure:
+### 2. Install dependencies
 
-    platform/problem-number-problem-name/
-        ├── solution.js
-        ├── solution.test.js
-        └── README.md
+```bash
+npm install
+```
 
--   Add problem details in main README.md table.
--   Write clean, commented code.
--   Include Jest test cases.
+### 3. Run the tests
+
+```bash
+npm test              # run the full Jest suite once
+npm run test:watch    # re-run tests on file changes
+```
+
+## Adding a New Problem
+
+Create a folder inside the matching platform directory using this layout:
+
+```text
+platform/problem-number-problem-name/
+├── solution.js
+├── solution.test.js
+└── README.md
+```
+
+Then:
+
+1. Add a row for the problem to the platform index table (for example `codeforces/README.md`).
+2. Write clean, well-commented code exported as the default function.
+3. Add Jest tests covering normal cases, edge cases and examples.
+4. Update the problem README with the approach, complexity and tags.
+
+Pull requests are welcome — please keep each problem self-contained and make sure `npm test` passes before opening one.
+
+## Author
+
+**Omar Faruk Sarkar** — Full-Stack Engineer
+
+- GitHub: [@frksarkar](https://github.com/frksarkar)
+- Portfolio: [frksarkar.com](https://www.frksarkar.com)
+- LinkedIn: [frk-sarkar](https://www.linkedin.com/in/frk-sarkar/)
+- Email: [frksarkar1@gmail.com](mailto:frksarkar1@gmail.com)

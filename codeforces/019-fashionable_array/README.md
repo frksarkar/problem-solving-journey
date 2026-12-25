@@ -1,4 +1,4 @@
-# 005. Fashionable Array (Codeforces)
+# 019. Fashionable Array (Codeforces)
 
 > ### 🔗 Link: [Codeforces - Fashionable Array ](https://codeforces.com/problemset/problem/2110/A)
 
@@ -40,15 +40,16 @@ fashionable.
 <details>
  <summary> 💡 Solution Approach </summary>
 
-- If the array is already fashionable, then the minimum number of operations required is 0.
-- Otherwise, the minimum number of operations required is the number of elements in the array minus 1.
+- A fashionable array needs `min(a) + max(a)` to be even, which means the minimum and maximum must have the same parity.
+- After sorting, all even elements and all odd elements are grouped together, so we can keep the larger parity group (either the even window or the odd window) and remove everything else.
+- The answer is `n - max(evenCount, oddCount)` — equivalently, the length of the array minus the longest same-parity window.
 
 </details>
 
 ## 🕒 Time and Space Complexity
 
-- **Time Complexity:** O(n)
-- **Space Complexity:** O(1)
+- **Time Complexity:** O(n log n) — sorting dominates; the parity windows are found in a single pass.
+- **Space Complexity:** O(1) — auxiliary space beyond the input array.
 
 ## 🧠 Tags
 

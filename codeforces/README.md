@@ -19,3 +19,4 @@
 | 015 | Wrong Subtraction   | Easy       | brute force, greedy                 | [View](./015-wrong_subtraction/README.md)   | ✅ Done |
 | 016 | B++                 | Easy       | greedy, implementation              | [View](./016-b_plus_plus/README.md)         | ✅ Done |
 | 017 | Boy or Girl         | Easy       | string, implementation, brute force | [View](./017-boy_or_girl/README.md)         | ✅ Done |
+| 019 | Fashionable Array   | Easy       | Sorting, Math                       | [View](./019-fashionable_array/README.md)   | ✅ Done |
